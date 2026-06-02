@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import Logo from "../../public/assets/images/axis-and-matter-logo.png";
+import Logo from "../../public/assets/images/logo.png";
 import Button from "../Button/Button";
 import NavMenu from "./components/NavMenu/NavMenu";
 import styles from "./Header.module.scss";

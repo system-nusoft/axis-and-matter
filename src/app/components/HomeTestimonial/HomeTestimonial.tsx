@@ -8,6 +8,7 @@ import Kapil from "../../public/assets/images/kapil.png";
 import Tom from "../../public/assets/images/tom.png";
 import Bill from "../../public/assets/images/bill.png";
 import Venu from "../../public/assets/images/venu.png";
+import Ali from "../../public/assets/images/ali-shaikh.png";
 import LeftArrow from "../../public/assets/images/testimonial-left-arrow-am.svg";
 import RightArrow from "../../public/assets/images/testimonial-right-arrow-am.svg";
 import styles from "./HomeTestimonial.module.scss";
@@ -36,24 +37,31 @@ const testimonials = [
   },
   {
     id: 4,
+    name: "Venu Hemige",
+    role: "VP Engg, Graphiant",
+    text: `"nuSoft's expertise and collaboration have helped us accelerate our development lifecycle. Safwan and his team are reliable partners, making it an easy decision to work with them again."`,
+    image: Venu,
+  },
+  {
+    id: 5,
     name: "Tom Holt",
     role: "CRO, DataEndure",
     text: `"nuSoft’s depth of expertise and urgency consistently impress us. We rely on them for internal software integration and deployment."`,
     image: Tom,
   },
   {
-    id: 5,
+    id: 6,
     name: "Bill Bosworth",
     role: "DSD, Intervision",
     text: `"nuSoft is fast, responsive, and dependable—a stalwart in our development efforts. Always a pleasure to work with them."`,
     image: Bill,
   },
   {
-    id: 6,
-    name: "Venu Hemige",
-    role: "VP Engg, Graphiant",
-    text: `"nuSoft's expertise and collaboration have helped us accelerate our development lifecycle. Safwan and his team are reliable partners, making it an easy decision to work with them again."`,
-    image: Venu,
+    id: 7,
+    name: "Ali Shaikh",
+    role: "CEO, Graphiant",
+    text: `"Thank you to you and your team. We've relied on your team to plug a multitude of gaps over the years in lots of different forms, and we are incredibly grateful for all the support you have given us on our journey. Thank you so very much!"`,
+    image: Ali,
   },
 ];
 

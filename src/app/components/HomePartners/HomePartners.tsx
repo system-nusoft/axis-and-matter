@@ -15,6 +15,7 @@ import Spectredge from "../../public/assets/images/spectredge-am.png";
 import Tamba from "../../public/assets/images/tamba-am.png";
 import TF from "../../public/assets/images/tech-factory-am.png";
 import Textify from "../../public/assets/images/textify-am.png";
+import CyrusOne from "../../public/assets/images/cyrus-one-am.png";
 import styles from "./HomePartners.module.scss";
 
 const logos = [
@@ -30,6 +31,7 @@ const logos = [
   { src: Tamba, alt: "tamba", height: 25 },
   { src: PathApp, alt: "path-app", height: 40 },
   { src: TF, alt: "tech-factory", height: 32 },
+  { src: CyrusOne, alt: "cyrus-one", height: 55 },
 ];
 
 const HomePartners = () => {

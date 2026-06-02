@@ -163,10 +163,10 @@
 
   p {
     margin: 0;
-    height: 8rem;
+    height: 9rem;
 
     @include md {
-      height: 10rem;
+      height: 12rem;
     }
 
     @include lg {
